@@ -67,8 +67,11 @@
 * [Hacker News](http://www.daemonology.net/hn-daily/)
 * [Alloy前端周刊](http://www.alloyteam.com/alloyshare/weekly/p/latest)
 
+### 其他
+* [shell book](https://tinylab.gitbooks.io/shellbook/)
 
-_最后更新时间2017-10-30 11:51:29_
+
+_最后更新时间2017-11-7 17:14:34_
 
 
 
