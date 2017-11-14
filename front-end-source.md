@@ -46,6 +46,7 @@
 * [CSS-Tricks](https://css-tricks.com/)
 * [学习CSS布局](http://zh.learnlayout.com/)
 * [CSS参考手册](http://css.doyoe.com/)
+* [magic-of-css](http://adamschwartz.co/magic-of-css)
 
 
 ### 工具
@@ -59,6 +60,7 @@
 * [Text to ASCII](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
 * [ASCIIFlow](http://asciiflow.com/)
 * [Mobile UA](http://www.fynas.com/ua)
+* [markdown-here](http://markdown-here.com/)
 
 ### Weekly
 * [JavaScriptKicks](https://javascriptkicks.com/)
@@ -71,7 +73,7 @@
 * [shell book](https://tinylab.gitbooks.io/shellbook/)
 
 
-_最后更新时间2017-11-7 17:14:34_
+_最后更新时间2017-11-14 10:41:00_
 
 
 
