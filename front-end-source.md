@@ -25,7 +25,7 @@
 * [腾讯全端AlloyTeam](http://www.alloyteam.com/)
 * [奇舞团75team](https://75team.com/)
 * [京东凹凸实验室](https://aotu.io/)
-
+* [github issue reader](https://gitissue.com)
 
 ### javascript
 * [JSConf](http://jsconf.com/)
