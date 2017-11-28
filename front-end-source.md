@@ -71,9 +71,10 @@
 
 ### 其他
 * [shell book](https://tinylab.gitbooks.io/shellbook/)
+* [canvas边学边练](https://airingursb.gitbooks.io/canvas/content/)
 
 
-_最后更新时间2017-11-14 10:41:00_
+_最后更新时间2017-11-28 19:34:10_
 
 
 
