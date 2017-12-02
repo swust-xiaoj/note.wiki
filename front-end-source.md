@@ -3,6 +3,7 @@
 * [f2er club](http://f2er.club/)
 * [js dig](http://jsdig.com/)
 * [前端开发资源库](https://www.awesomes.cn/)
+* [创造师网址导航](http://chuangzaoshi.com)
 
 ### 博客/社区
 * [掘金](https://juejin.im/)
@@ -74,7 +75,7 @@
 * [canvas边学边练](https://airingursb.gitbooks.io/canvas/content/)
 
 
-_最后更新时间2017-11-28 19:34:10_
+_最后更新时间2017-12-2 15:21:27_
 
 
 
